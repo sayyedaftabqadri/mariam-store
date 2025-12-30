@@ -1,0 +1,43 @@
+.container {
+    position: relative;
+    bottom: 650px;
+    width: f;
+}
+.heading {
+    display: flex;
+    justify-content: space-around;
+}
+
+.head {
+    color: white;
+}
+
+.navbars {
+    display: flex;
+    justify-content: space-evenly;
+    width: 35%;
+    position: relative;
+    top: 30px;
+    margin-left: 250px;
+}
+
+.buttons {
+    text-decoration: none;
+    font-size: 18px;
+    color: white;
+}
+
+.buttons:hover {
+    text-decoration: underline;
+}
+
+.png {
+    display: flex;
+    align-items: center;
+}
+
+.image {
+    width: 80px;
+    height: 60px;
+    cursor: pointer;
+}

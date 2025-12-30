@@ -1,0 +1,56 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
+
+
+.head-content {
+    position: relative;
+    bottom: 580px;
+    left: 60px;
+}
+
+.header {
+    color: white;
+    font-weight: bold;
+    font-size: 55px;
+}
+
+.para {
+    position: relative;
+    bottom: 20px;
+    color: white;
+}
+
+.btn {
+    width: 20%;
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    bottom: 20px;
+}
+
+.bars {
+    color: white;
+    font-size: 20px;
+    border: 1px solid white;
+    width: 100px;
+    text-align: center;
+    border-radius: 50px;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.bars:hover {
+    background-color: goldenrod;
+    transition: 1s ease;
+}
+
+.couch {
+    width: 800px;
+    float: right;
+    position: relative;
+    bottom: 400px;
+    right: 0px;
+}
